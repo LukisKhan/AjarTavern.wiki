@@ -33,11 +33,13 @@
   },
 
   ui: {
-    loading: boolean
+    modualOpen: true
   },
   
   errors: {
-    login: ["Incorrect username or password credentials"]
+    userErrors: ["Incorrect username or password credentials"],
+    sessionErrors: ["Please login"],
+    reviewErrors:["Review requires a title", "Review requires a body"]
   },
 
   session: {
