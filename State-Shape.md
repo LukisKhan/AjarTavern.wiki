@@ -26,7 +26,7 @@
     Bookings: {
       1: {
         userId: 1,
-        restaurant_id: 1,
+        restaurantId: 1,
         bookTime: "6:00AM"
       }
     }
