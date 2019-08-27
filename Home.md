@@ -1,3 +1,3 @@
 Welcome to the ProjectOne wiki!
 
-[+Schema]Schema
+[Schema](./schema)
